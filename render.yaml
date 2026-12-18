@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: affiliate-mentor-bot
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: LLM_API_KEY
+        sync: false
+      - key: LLM_BASE_URL
+        value: https://api.groq.com/openai/v1
+      - key: LLM_MODEL
+        value: openai/gpt-oss-120b
+      - key: TIMEZONE
+        value: Asia/Barnaul
+      - key: DIGEST_HOUR
+        value: "10"
+      - key: DIGEST_MINUTE
+        value: "0"

@@ -1,0 +1,1 @@
+"""Affiliate Digest Bot package."""
